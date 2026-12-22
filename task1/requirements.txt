@@ -1,0 +1,11 @@
+chess
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+xgboost
+catboost
+matplotlib
+seaborn
+pyarrow
